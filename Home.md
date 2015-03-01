@@ -4,6 +4,11 @@ This is a wiki set up to ask questions and post answers regarding the technical 
 Go to the end of the document and add a new line, starting with h2, or two hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 ### And how can I add a follow-up question or solution to a question?
 Add a new line below the question, and start the line with h3, or three hash-tags, to post a title.  Then start a new line again, and add more information.
+## I can't calculate new geometries based on my custom projection
+First, make sure your new projection is really in the `spatial_ref_sys` table, and that all the parameters are correct.
+Second, make sure your geometry column is registered in the `geometry_columns` table, and that it's registered to the new SRID you're trying to project to.
+Third, make sure the geometry you're translating from really exists, and has data.  Check this with the `astext()` function and check it's registration in the `geometry_columns` table.
+Finally, make sure the geometry you're translating from has all the same SRID's as the column it is registered to.  Check this with the `srid()` function (similar to astext(), but it tells you the SRID for each record in the geometry column).
 ## I can't map a field from a database with Graduated Symbols in QGIS
 This is probably caused by the field being recognized as a data type other than a number.  Double check the fields in the layer's properties to make sure it's the right data type.  Then double check the column's data type in the database.  Remember to specify the data type when you create a new column in the database.
 
