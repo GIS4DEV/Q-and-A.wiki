@@ -14,7 +14,7 @@ This is probably caused by the field being recognized as a data type other than 
 
 If you have calculated a numeric field on the fly in a `SELECT` query and added the results to the QGIS map canvas, the data type might be registered as `TEXT`, making it impossible to use for mapping numerical data.  In this case, you're better off adding a new column in DB Manager with the correct data type and using `UPDATE` to make a permanent record of the calculation.  See Pre Lab 3, where we calculated DistJoin based on information selected from another table.
 
-###Why won't my new column in the database show up in the layer in QGIS?
+###Why won't my new column in the database show up in QGIS?
 If you first add a table to QGIS from DB Manager and then you change the schema of that table in DB Manager by adding a table, the new column does not show up in the QGIS attribute table.  It doesn't seem to matter if you re-connect the database or add new versions of the layer, or even disconnect the database, close QGIS, start a new QGIS project, and re-connect the database.  This problem even persisted through making a new copy of the database!  The best solution I have thus far is to copy a new version of the table in your database: 
 `CREATE TABLE newTableName AS SELECT columnsFromOldTable FROM oldTableName`
 and then recover the geometry metadata:
