@@ -19,3 +19,9 @@ If you first add a table to QGIS from DB Manager and then you change the schema 
 `CREATE TABLE newTableName AS SELECT columnsFromOldTable FROM oldTableName`
 and then recover the geometry metadata:
 `SELECT recovergeometrycolumn('newTableName', 'GeometryColumn', SRID, 'GEOMETRYTYPE')`
+
+###Why won't my shapefile layer import from QGIS to SpatiaLite using DB Manager?
+The root of this problem is that SpatiaLite is trying to create a new primary key column, and probably trying to name it `pk`. However the shapefile already has a `pk` column, and this is causing the import to crash. There are two solutions to this:
+1) delete the `pk` column from the shapefile before you import it.
+*-or-*
+2) while using the import layer tool in DB Manager, specify the primary key to be cat Use cat because in the transitions between SpatiaLite, QGIS, and GRASS, the `pk` field has become a text data type.
