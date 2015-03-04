@@ -25,3 +25,6 @@ SpatiaLite creates a primary key column for each table it imports, and tries to 
 1) delete the `pk` column from the shapefile before you import it.
 *-or-*
 2) while using the import layer tool in DB Manager, specify the primary key to be cat Use `cat` as a primary key, since it is of type `integer` and all the values are unique.
+
+###Why do I get an error when I try to load a selection in DB Manager to the QGIS map?
+It turns out that DB Manager throws an error if a selection's geometry uses a custom projection that is not found in QGIS.  The best fix for this is hacking the QGIS `srs.db` database of projections, but students do not have permission to do so in the lab.  Instead, you can create a new table based on the selection (`CREATE TABLE tableName AS SELECT ...` ), `registergeometrycolumn()`, and add the resulting table to the map.
