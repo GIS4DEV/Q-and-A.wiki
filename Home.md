@@ -31,5 +31,7 @@ DB Manager returns an error if a selection's geometry uses a custom projection t
 
 ###Why doesn't my custom projection work?
 This question could come from observing that the custom projection will not display in QGIS or from observing that a new column with the custom projection is not properly storing transformed coordinates.  The most common solutions I've seen are:
+
 1) Make sure you haven't accidentally switched latitude and longitude.
+
 2) Make sure you have included one and only one datum, either in the form of `+datum`, or a combination of `+ellps` and `+towgs84`.  Also note that these seem to be case-sensitive, i.e. `wgs84` is not the same as `WGS84`.
