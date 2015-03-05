@@ -30,8 +30,6 @@ SpatiaLite creates a primary key column for each table it imports, and tries to 
 DB Manager returns an error if a selection's geometry uses a custom projection that is not found in QGIS.  The best fix for this is hacking the QGIS `srs.db` database of projections, but students do not have permission to do so in the lab.  Instead, you can create a new table based on the selection (`CREATE TABLE tableName AS SELECT ...` ), `registergeometrycolumn()`, and add the resulting table to the map.
 
 ###Why doesn't my custom projection work?
-This question could come from observing that the custom projection will not display in QGIS or from observing that a new column with the custom projection is not properly storing transformed coordinates.  The most common solutions I've seen are:
-
-1) Make sure you haven't accidentally switched latitude and longitude.
-
+This question could come from observing that the custom projection will not display in QGIS or from observing that a new column with the custom projection is not properly storing transformed coordinates.  The most common solutions I've seen are:  
+1) Make sure you haven't accidentally switched latitude and longitude.  
 2) Make sure you have included one and only one datum, either in the form of `+datum`, or a combination of `+ellps` and `+towgs84`.  Also note that these seem to be case-sensitive, i.e. `wgs84` is not the same as `WGS84`.
