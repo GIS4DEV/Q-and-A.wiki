@@ -1,14 +1,15 @@
 # Welcome to the Q-and-A wiki!  
 This is a wiki set up to ask questions and post answers regarding the technical challenges associated with using open-source geographic information systems.
 ## How can I add a question?
-Go to the end of the document and add a new line, starting with h2, or two hash-tags.  Type a short title to your question.  Then start a new line and add more information.
-### And how can I add a follow-up question or solution to a question?
-Add a new line below the question, and start the line with h3, or three hash-tags, to post a title.  Then start a new line again, and add more information.
+Go to the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
+
+
 ### I can't calculate new geometries based on my custom projection
 First, make sure your new projection is really in the `spatial_ref_sys` table, and that all the parameters are correct.
 Second, make sure your geometry column is registered in the `geometry_columns` table, and that it's registered to the new SRID you're trying to project to.
 Third, make sure the geometry you're translating from really exists, and has data.  Check this with the `astext()` function and check it's registration in the `geometry_columns` table.
 Finally, make sure the geometry you're translating from has all the same SRID's as the column it is registered to.  Check this with the `srid()` function (similar to 'astext()', but it tells you the SRID for each record in the geometry column).
+
 ### I can't map a field from a database with Graduated Symbols in QGIS
 This is probably caused by the field being recognized as a data type other than a number.  Double check the fields in the layer's properties to make sure it's the right data type.  Then double check the column's data type in the database.  Remember to specify the data type when you create a new column in the database by adding `REAL` or `INTEGER` to the `ALTER TABLE ... ADD COLUMN ...` statement.
 
@@ -25,9 +26,6 @@ SpatiaLite creates a primary key column for each table it imports, and tries to 
 1) delete the `pk` column from the shapefile before you import it.
 *-or-*
 2) while using the import layer tool in DB Manager, specify the primary key to use `cat` as a primary key, since it is of type `integer` and all the values are unique.
-
-###Why do I get an error when I try to load a selection in DB Manager to the QGIS map?
-DB Manager returns an error if a selection's geometry uses a custom projection that is not found in QGIS.  The best fix for this is hacking the QGIS `srs.db` database of projections, but students do not have permission to do so in the lab.  Instead, you can create a new table based on the selection (`CREATE TABLE tableName AS SELECT ...` ), `registergeometrycolumn()`, and add the resulting table to the map.
 
 ###Why doesn't my custom projection work?
 This question could come from observing that the custom projection will not display in QGIS or from observing that a new column with the custom projection is not properly storing transformed coordinates.  The most common solutions I've seen are:  
