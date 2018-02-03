@@ -14,19 +14,19 @@ This is probably caused by the field being recognized as a data type other than 
 
 If you have calculated a numeric field on the fly in a `SELECT` query and added the results to the QGIS map canvas, the data type might be registered as `TEXT`, making it impossible to use for mapping numerical data.  In this case, you're better off adding a new column in DB Manager with the correct data type and using `UPDATE` to make a permanent record of the calculation.  See Pre Lab 3, where we calculated DistJoin based on information selected from another table.
 
-###Why won't my new column in the database show up in QGIS?
+### Why won't my new column in the database show up in QGIS?
 If you first add a table to QGIS from DB Manager and then you change the schema of that table in DB Manager by adding a table, the new column does not show up in the QGIS attribute table.  It doesn't seem to matter if you re-connect the database or add new versions of the layer, or even disconnect the database, close QGIS, start a new QGIS project, and re-connect the database.  This problem even persisted through making a new copy of the database!  This observation led me to believe there must be some metadata about the table stored in the database itself... and there is, in the `geometry_columns_field_infos` and `geometry_columns_statistics` metadata tables.  
 You can update these with a SpatiaLite function: `SELECT UpdateLayerStatistics('table-name')`.  For example, if I need to update columns/fields for a table named `Districts`, you can use `SELECT UpdateLayerStatistics('Districts')` to update all the metadata for that table.  The next time you add `Districts` to the map, it will have all of its columns.
 If you're wondering why SpatiaLite wasn't programmed to update these statistics automatically, read the programmers' discussion about this issue [here](https://groups.google.com/forum/#!topic/spatialite-users/FOq1DPRDkJw).
 Believe it or not, similar issues crop up in ArcGIS as well-- sometimes you have to use a `calculate statistics` tool to update the statistics for a raster dataset before the dataset can be displayed or used in analysis.
 
-###Why won't my shapefile layer import from QGIS to SpatiaLite using DB Manager?
+### Why won't my shapefile layer import from QGIS to SpatiaLite using DB Manager?
 SpatiaLite creates a primary key column for each table it imports, and tries to name it `pk` by default. However, if your shapefile was previously exported from SpatiaLite, then it already has a `pk` column, and the conflict causes DB Manager to crash. There are two solutions to this:
 1) delete the `pk` column from the shapefile before you import it.
 *-or-*
 2) while using the import layer tool in DB Manager, specify the primary key to use `cat` as a primary key, since it is of type `integer` and all the values are unique.
 
-###Why doesn't my custom projection work?
+### Why doesn't my custom projection work?
 This question could come from observing that the custom projection will not display in QGIS or from observing that a new column with the custom projection is not properly storing transformed coordinates.  The most common solutions I've seen are:  
 1) Make sure you haven't accidentally switched latitude and longitude.  
 2) Make sure you have included one and only one datum, either in the form of `+datum`, or a combination of `+ellps` and `+towgs84`.  Also note that these seem to be case-sensitive, i.e. `wgs84` is not the same as `WGS84`.
