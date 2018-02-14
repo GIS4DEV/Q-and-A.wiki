@@ -1,7 +1,7 @@
 # Open GIS & Development Wiki
 Please practice editing wikis here by adding insights & comments regarding Martin & Wing (2007), Dunn Atkins & Townsend (1997), and Pearce & Mushtaq (2009).
 
-** Trisha Singh **
+**Trisha Singh**
 
 The Martin and Wing reading resonated with me most. In talking about GIS as a discourse rather than a tool, Martin and Wing are themselves taking a significant step towards changing the discourse of GIS. In reading the sections comparing Economics to GIS, a more powerful parallel emerged to me: GIS is to Geography what Econometrics is to Economics. The field of Economics is also being overtaken by the positivist Econometrics, and objective results are valued while economic theory is often disregarded. Like with Econometrics, it is dangerous to view GIS as the singular way to conduct analysis. In a world full of technological advances and abundant data, it is tempting for social scientists to abandon social theory in favour of objective analysis. However, in my opinion, social scientists can never provide objective answers; the numbers or spatial analysis will always be subject to biases such as the researcher's motivations, errors in collecting data, or inability to correctly interpret the results of the analysis. The inconsistencies or biases arising in GIS or Econometrics research must be informed by theory in the discipline. This is illustrated in the text through the example about Chinese history informing the way GIS datasets are formed.
 
