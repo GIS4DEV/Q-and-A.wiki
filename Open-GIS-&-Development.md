@@ -31,7 +31,7 @@ Dunn, Atkins, and Townsend further contemplate the role of GIS in development an
 Pearce and Mushtaq argue that open source GIS and other forms of OSAT could directly combat the capitalistic and militaristic model of corporate GIS. The potential for access to open source software, specifically in development, equips local communities and organizations with a tool to alleviate poverty and mitigate destruction through informed strategy. All three papers argue for reclamation or rethinking of the current discourse around GIS. The authors envision a future where the application of critical GIS is used to mitigate, rather than exacerbate, social inequalities and exploitation. The liberal arts education positions us, as students, to engage in critical thought around the discourse of GIS and to work to implement a more critical perspective and use of the technology.  
 
 
-Alyne Goncalves
+**Alyne Goncalves**
 
 Martin and Wing talk about actively participating in the monolithic GIS despite their understanding of the need for a more critical approach to teaching the tools of GIS. They hope that pedagogy will become a site for the active criticism of GIS which is probably one of the surest ways to create a new wave of GIS practitioners that are more conscious of the different dimensions of GIS practice. Their position denounces a structural problem, within the way that GIS is taught, that surpasses their own ability to act. 
 
