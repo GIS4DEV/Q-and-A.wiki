@@ -32,5 +32,5 @@ This question could come from observing that the custom projection will not disp
 1) Make sure you haven't accidentally switched latitude and longitude.  
 2) Make sure you have included one and only one datum, either in the form of `+datum`, or a combination of `+ellps` and `+towgs84`.  Also note that these seem to be case-sensitive, i.e. `wgs84` is not the same as `WGS84`.
 
-###Optical calibration in Orfeo returning a raster of 0's
+### Optical calibration in Orfeo returning a raster of 0's
 When I run the optical calibration tool on my concatenated image, the output raster values are all 0. I'm fairly confident I grabbed the correct numbers from the metadata files for each scene, and my .txt files are formatted as in the tutorial, just for all 6 bands. I checked the "logs" tab in the tool and there are no error messages and the tool seems to be accessing all of the information and attached files correctly. Has anyone else had this issue or are there any other things to troubleshoot for? 
