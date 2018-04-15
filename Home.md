@@ -32,5 +32,16 @@ This question could come from observing that the custom projection will not disp
 1) Make sure you haven't accidentally switched latitude and longitude.  
 2) Make sure you have included one and only one datum, either in the form of `+datum`, or a combination of `+ellps` and `+towgs84`.  Also note that these seem to be case-sensitive, i.e. `wgs84` is not the same as `WGS84`.
 
+## Questions about Lab 8
+
+One, if you're really stuck on this lab, please take some time away from the computer to do the readings.
+Two, the general idea is to find & choose the best way to deal with the SLC-off gaps before running any kind of classification tool. Between patching any combination of granules, closing gaps, or closing gaps with spline, choose the best option.
+Three, it looks like "clustering for grids" is now named "k-means clustering for grids".
+Four, trouble with optical calibration (see below)
+
 ### Optical calibration in Orfeo returning a raster of 0's
 When I run the optical calibration tool on my concatenated image, the output raster values are all 0. I'm fairly confident I grabbed the correct numbers from the metadata files for each scene, and my .txt files are formatted as in the tutorial, just for all 6 bands. I checked the "logs" tab in the tool and there are no error messages and the tool seems to be accessing all of the information and attached files correctly. Has anyone else had this issue or are there any other things to troubleshoot for? 
+
+### Can anyone who is stuck on optical calibration resulting in 0's copy their attempted run of the algorithm (find in Processing -> History in the QGIS document you were using)? There just isn't enough context here or from a few email queries for me to figure out what the issue is. For context, my optical calibration test on the first four bands looks like this:
+`processing.runalg("otb:opticalcalibration","C:/Users/josephh/Documents/openGIS/KiliLULC/LE07_L1TP_168062_20120105_20161204_01_T1/nodata/ConcatenateImages_1234.tif",128,0,37,7,5,1,2012,54.74805,126.648,90,0,"C:/Users/josephh/Documents/openGIS/KiliLULC/LE07_L1TP_168062_20120105_20161204_01_T1/gainsBiases.True","C:/Users/josephh/Documents/openGIS/KiliLULC/LE07_L1TP_168062_20120105_20161204_01_T1/solarIllumination.txt","",2,1,"C:/Users/josephh/Documents/openGIS/KiliLULC/LE07_L1TP_168062_20120105_20161204_01_T1/calibrate1234inQGIS.tif")`
+Also, please confirm that the bands all look OK after concatenating them.
