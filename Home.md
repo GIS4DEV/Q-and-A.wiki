@@ -41,6 +41,11 @@ This question could come from observing that the custom projection will not disp
 5. Trouble with optical calibration (see below, and also, you may try running Image Concatenation and Optical Calibration in the Orfeo program rather than through QGIS. You'll have slightly more control over the modules by going through Orfeo directly).
 
 ### Optical calibration in Orfeo returning a raster of 0's
+Some thoughts from Joe:
+1. are you sure the output is all 0's or is it just displaying poorly? Use identify tool to inspect some particular values.
+2. did you force the output to be of the integer type?  It will need to be double or float to store decimals.
+3. try doing this with only the blue, green, red, NIR, and two SWIR bands
+
 When I run the optical calibration tool on my concatenated image, the output raster values are all 0. I'm fairly confident I grabbed the correct numbers from the metadata files for each scene, and my .txt files are formatted as in the tutorial, just for all 6 bands. I checked the "logs" tab in the tool and there are no error messages and the tool seems to be accessing all of the information and attached files correctly. Has anyone else had this issue or are there any other things to troubleshoot for? 
 
 When I try to Optically Calibrate I get a message that says
