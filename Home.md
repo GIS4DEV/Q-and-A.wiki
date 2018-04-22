@@ -50,6 +50,7 @@ When I run the optical calibration tool on my concatenated image, the output ras
 
 When I try to Optically Calibrate I get a message that says
 "'Optical Calibration' has failed with return status -1. Please refer to 'OpticalCalibration' documentation and check log tab.'" Not sure how this differs from getting return values of zero, but I have written and rewritten all of the inputs and everything seems like it should work. My gains and bias document and my solar illuminations document are both notepad--did anyone try using other applications? I used the parameters from the metadata but still had no output. (Matia)
+Use notepad++, I found that using notepad gave weird breaks in the texts. - Steven
 
 Can anyone who is stuck on optical calibration resulting in 0's copy their attempted run of the algorithm (find in Processing -> History in the QGIS document you were using)? There just isn't enough context here or from a few email queries for me to figure out what the issue is. For context, my optical calibration test on the first four bands looks like this:
 
