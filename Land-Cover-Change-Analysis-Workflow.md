@@ -15,7 +15,12 @@ Detailed instructions are in Lab Five in the course manual. Summary:
 These steps are outlined in Lab 7.
 
 ### Before Landsat 8
-Requires the following: concatenate band images, manage noData, and optical calibration. These steps can be carried out in Orfeo and are outlined in Lab 8. Summary:
-* Image concatenation: 
-**
-* 
+Requires the following: concatenate band images, optical calibration, and manage noData. These steps can be carried out in Orfeo and are outlined in Lab 8 and in the videos L8a_Concatenate, L8b_OpticalCalibrationL8h_RecapOpticalCalibrationMaskingPatching. Summary:
+* Image concatenation: Launch OTB applications browser and use Image Manipulation -> ConcatenateImages. Set output to uint 8. Set different RGB composites to check.
+
+* Optical calibration: Use the scrapeMetaData sheet to fill out other parameters. 
+
+* NoData management:
+1. Set no data values.
+2. Create no data mask for each image.
+3. Apply masks to each other.
