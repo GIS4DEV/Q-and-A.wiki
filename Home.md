@@ -76,4 +76,4 @@ In order to draw polygons to create our classes, is helpful to have different vi
 
 Hope this is helpful! - Jonah
 
-Hello everyone! If anyone has trouble loading their image to google earth, I would recommend going through lab video 10a and following the steps to simplify your polygon so that google earth will actually be able to handle the size of the kml file
+Hello everyone! If anyone has trouble loading their image to google earth, I would recommend going through lab video 10a and following the steps to simplify your polygon so that google earth will actually be able to handle the size of the kml file - Hannah
