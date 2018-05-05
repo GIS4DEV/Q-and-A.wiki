@@ -58,3 +58,17 @@ This problem arises because Mosaic may be trying to interpolate values for the u
 ### What is going on with Superimpose Sensor?
 The video tutorial apparently makes this sound more complicated than it is. You have satellite scenes for two time periods. Let's call them Time A and Time B. They mostly overlap, but not quite, because the satellite orbits drift a little over time. You want to create one unified boolean mask with a 1 wherever there's legitimate data for all the bands for both periods of time. Before you can do that, the two scenes must share the exact same grid system. In SAGA, you'd accomplish this with the Resample module, by resampling one grid (let's say Time A) into the other grid's system (Time B's). You can then use band math, crosstabulation, and other tools on resampled grid A and the original grid B. In Orfeo, the tool is Superimpose Sensor, and it does the same work as RESAMPLE. In the video tutorial, I only make an additional copy of Grid B so that I could start the next section of the workflow in a new folder with consistently named scenes.
 To be absolutely clear, you resample or superimpose one grid (let's say Time A) into the other grid's system (Time B's), and then move along with the analysis using the resampled/superimposed Time A and the original Time B.  The next step is creating a boolean mask so that you can cut out all the extraneous data before you classify.
+
+### Clarification of what we need for Monday
+Hey everyone, I just spoke with Joe about what he wants us to have for Monday, and I figured I would post it here so that everyone can see it. 
+
+Our main objective is to create a poster that we can use to tell a story of what happened in our region of interest. Five components we can use to tell this story are:
+1. Population Change Maps
+2. Population Change Tables
+3. Land Cover Classification Maps
+4. Land Cover Classification Tables
+5. Scatterplot connecting the two (once the first four parts are complete)
+
+In order to draw polygons to create our classes, is helpful to have different visualizations of the satellite imagery (e.g. RGB, False Color, NDVI). An unsupervised classification can be helpful to make us thing like the computer and create polygons to differentiate between classes the algorithm might confuse. It is not necessary, however, to have a nice looking map and legend for the unsupervised classification. RGB, NDVI, and other maps can be helpful to tell a story and also they can look cool. 
+
+Hope this is helpful! - Jonah
