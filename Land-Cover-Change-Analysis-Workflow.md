@@ -11,4 +11,11 @@ Detailed instructions are in Lab Five in the course manual. Summary:
 
 ## Step 3: Correct the Images
 
-### Before Landsat 7
+### Landsat 8
+These steps are outlined in Lab 7.
+
+### Before Landsat 8
+Requires the following: concatenate band images, manage noData, and optical calibration. These steps can be carried out in Orfeo and are outlined in Lab 8. Summary:
+* Image concatenation: 
+**
+* 
