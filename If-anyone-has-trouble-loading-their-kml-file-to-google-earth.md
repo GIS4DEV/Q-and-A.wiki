@@ -1,1 +1,0 @@
-I would recommend going through video 10a and resampling your image in order to make your polygons a lot simpler so that google earth can handle the size of the image.
