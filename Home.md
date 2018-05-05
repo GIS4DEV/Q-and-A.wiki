@@ -60,7 +60,7 @@ The video tutorial apparently makes this sound more complicated than it is. You 
 To be absolutely clear, you resample or superimpose one grid (let's say Time A) into the other grid's system (Time B's), and then move along with the analysis using the resampled/superimposed Time A and the original Time B.  The next step is creating a boolean mask so that you can cut out all the extraneous data before you classify.
 
 ### Clarification of what we need for Monday
-Hey everyone, I just spoke with Joe about what he wants us to have for Monday, and I figured I would post it here so that everyone can see it. 
+Hey everyone, I just spoke with Joe about what he wants us to have for Monday, and I figured I would post it here so that everyone can see it. He went over this in class, but I thought it couldn't hurt to have it written in multiple places.
 
 Our main objective is to create a poster that we can use to tell a story of what happened in our region of interest. Five components we can use to tell this story are:
 1. Population Change Maps
