@@ -24,4 +24,4 @@ Requires the following: concatenate band images, optical calibration, and manage
 * NoData management:
   * Set no data values.
   * Create no data mask for each image.
-  * Apply masks to each other.
+  * Apply masks to each other. (L8h)
