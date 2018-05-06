@@ -60,7 +60,7 @@ The video tutorial apparently makes this sound more complicated than it is. You 
 To be absolutely clear, you resample or superimpose one grid (let's say Time A) into the other grid's system (Time B's), and then move along with the analysis using the resampled/superimposed Time A and the original Time B.  The next step is creating a boolean mask so that you can cut out all the extraneous data before you classify.
 
 ### Google Earth is struggling to render my polygons
-In case your cloud mask polygon is extremely complex, Google Earth might have a hard time drawing it. In this case, try looking at video L10a_Resampling and apply this resampling method to your boolean mask grid. This resampling will simplify the grid, after which you may or may not want to use majority filter again to further simplify it. This simplified grid should be easier to convert to polygons and render in Google Earth.
+In case your cloud mask polygon is extremely complex, Google Earth might have a hard time drawing it. In this case, try looking at video L10a_Resampling and apply this resampling method to your boolean mask grid. This resampling will simplify the grid, after which you may or may not want to use majority filter again to further simplify it. This simplified grid should be easier to convert to polygons and render in Google Earth. So, if anyone has trouble loading their image to google earth, I would recommend going through lab video 10a and following the steps to simplify your polygon so that google earth will actually be able to handle the size of the kml file - Hannah
 
 ### Clarification of what we need for Monday
 Hey everyone, I just spoke with Joe about what he wants us to have for Monday, and I figured I would post it here so that everyone can see it. He went over this in class, but I thought it couldn't hurt to have it written in multiple places.
@@ -76,6 +76,6 @@ In order to draw polygons to create our classes, it is helpful to have different
 
 Hope this is helpful! - Jonah
 
-Hello everyone! If anyone has trouble loading their image to google earth, I would recommend going through lab video 10a and following the steps to simplify your polygon so that google earth will actually be able to handle the size of the kml file - Hannah
-
+### SAGA's supervised classification module returns error: Could not initialize classifier from training areas
 Has anyone else encountered the error "could not initialize classifier from training areas" when trying to run supervised classification in SAGA? If so, did you find your error / how to get past it? The error window asks if I want to continue anyway, but then kills the program when I click okay. Thanks! - Jonah
+I haven't seen this before, but my best guesses are to try: 1) check that the polygons overlap your satellite image grids on the map and have the same projection system as the grids and 2) check that polygon attribute field you're using for classification has values for each of the polygons.
