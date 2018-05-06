@@ -43,6 +43,8 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Load training areas and make more polygons in QGIS. (L9e_DigitizeInQGIS)
 * Toggle edit the layer and add polygons for important or left out classes.
 
+## Step 6: Supervised Classification
+* 
 
 ## Notes: 
 * Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
