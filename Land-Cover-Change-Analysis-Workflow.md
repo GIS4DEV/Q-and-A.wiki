@@ -22,6 +22,6 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Optical calibration: Open the Calibration -> Optical Calibration tool. Save output as float, calibration level is Image to Top of Atmosphere, fill out the rest of the parameters using the scrapeMetaData sheet (may need to alter the formulae in the sheet depending on landsat year). (L8b_OpticalCalibration)
 
 * NoData management:
-  * Set no data values.
-  * Create no data mask for each image.
+  * Set no data values. (L8g_NoDataMasking)
+  * Create no data mask for each image and set same grid for both images.
   * Apply masks to each other. (L8h)
