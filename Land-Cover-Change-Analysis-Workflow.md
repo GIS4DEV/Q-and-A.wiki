@@ -47,9 +47,12 @@ Requires the following: concatenate band images, optical calibration, and manage
 ## Step 6: Supervised Classification
 * Use SAGA for this step.
 * Load the latest image in SAGA and use the training layer as a parameter in Imagery -> Classification -> Supervised Classification for Grids. (L9f_SupervisedClassification, 2:45 onwards) 
-* 
+* Combine any classes if needed with the excel sheet based reclassification method outlined above. (L9i_ReclassifyMajorityFilter)
+* Run majority filter to remove noise. (L9i_ReclassifyMajorityFilter, 6:45 onwards)
+* Save all files.
 
 ## Notes: 
 * Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
 * To get a nice visualization in QGIS, set Red bank to 4, Green band to 3, Blue band to 2, and select contrast enhancement -> Stretch to MinMax -> Mean +- sd. (L9e_DigitizeInQGIS)
+* Additional topics mentioned in L9g_ClassificationResults: Looking at spectral signatures of classes, texture analysis.
 
