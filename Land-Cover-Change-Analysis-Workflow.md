@@ -25,3 +25,10 @@ Requires the following: concatenate band images, optical calibration, and manage
   * Resample to match grid system. Use Geometry -> Superimpose tool. 
   * Create data mask (=1 if value in both images, 0 if no data in either image). Use Miscellaneous -> Band Math tool and expression <im1b1 && im1b2 && im1b3 && im1b4 && im1b5 && im2b1 && im2b2 && im2b3 && im2b4 && im2b5>.
   * Apply this mask to trim images. Use Conversion -> ManageNoData tool -> Apply a mask as no data.
+
+## Step 4: Unsupervised Classification 
+* Use SAGA and trimmed images from previous step.
+* Tools -> Imagery -> Classification -> K-Means Clustering for Grids. (L8i_KMeans)
+* If helpful, reclassify clusters. (L8i2_KMeansClasses)
+
+
