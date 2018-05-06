@@ -41,8 +41,10 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Load mask into Q and export biggest polygon as kml to view in Google Earth.
 * Make polygons for training classes. ( L9d_DigitizeTrainingAreas)
 * Load training areas and make more polygons in QGIS. (L9e_DigitizeInQGIS)
+* Toggle edit the layer and add polygons for important or left out classes.
 
 
 ## Notes: 
 * Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
 * To get a nice visualization in QGIS, set Red bank to 4, Green band to 3, Blue band to 2, and select contrast enhancement -> Stretch to MinMax -> Mean +- sd. (L9e_DigitizeInQGIS)
+
