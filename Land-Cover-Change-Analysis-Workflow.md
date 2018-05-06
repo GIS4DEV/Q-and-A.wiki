@@ -29,6 +29,12 @@ Requires the following: concatenate band images, optical calibration, and manage
 ## Step 4: Unsupervised Classification 
 * Use SAGA and trimmed images from previous step.
 * Tools -> Imagery -> Classification -> K-Means Clustering for Grids. (L8i_KMeans)
-* If helpful, reclassify clusters. (L8i2_KMeansClasses)
+* Simplified classification when you want to create a mask for clouds:
+  * Mark clusters as clouds or no clouds.
+  * Reclassify the cluster layer to get rid of duplicates. Clean and make two excel sheets, assign 0 to clouds, then Grid -> Tools -> Reclassify Grid Values. ( L9a_ReclassifyFilter)
+  * Reduce noise from classification filter by using majority filter. Grid -> Filter -> Majority/Minority Filter. (L9b_MajorityFilter)
+  * Reclassify again to make boolean mask. Grid -> Tools -> Reclassify Grid Values tool to make everything greater than or equal to 1 into 1 (Thus clouds become nodata). (L9c_MaskInRasterAndVector)
 
 
+
+* Note: Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
