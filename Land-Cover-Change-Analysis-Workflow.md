@@ -36,6 +36,13 @@ Requires the following: concatenate band images, optical calibration, and manage
   * [Only do this if more than 2 classes] Reclassify again to make boolean mask. Grid -> Tools -> Reclassify Grid Values tool to make everything greater than or equal to 1 into 1 (Thus clouds become 0). (L9c_MaskInRasterAndVector)
   * Convert SAGA grid to polygon to use in QGIS. Shapes -> Grid Tools -> Vectorizing Grid Classes. 
 
+## Step 5: Create Training Areas for Supervised Classification
+* Can do this in QGIS.
+* Load mask into Q and export biggest polygon as kml to view in Google Earth.
+* Make polygons for training classes. ( L9d_DigitizeTrainingAreas)
+* Load training areas and make more polygons in QGIS. (L9e_DigitizeInQGIS)
 
 
-* Note: Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
+## Notes: 
+* Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
+* To get a nice visualization in QGIS, set Red bank to 4, Green band to 3, Blue band to 2, and select contrast enhancement -> Stretch to MinMax -> Mean +- sd. (L9e_DigitizeInQGIS)
