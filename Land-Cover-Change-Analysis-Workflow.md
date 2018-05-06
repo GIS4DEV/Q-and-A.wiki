@@ -23,4 +23,5 @@ Requires the following: concatenate band images, optical calibration, and manage
 
 * NoData management: (L8h_RecapOpticalCalibrationMaskingPatching, 6:45 onwards)
   * Resample to match grid system. Use Geometry -> Superimpose tool. 
-  * Remove values that don't exist in the other layer using Miscellaneous -> Band Math tool. Use expression <im1b1 && im1b2 && im1b3 && im1b4 && im1b5 && im2b1 && im2b2 && im2b3 && im2b4 && im2b5>.
+  * Create data mask (=1 if value in both images, 0 if no data in either image). Use Miscellaneous -> Band Math tool and expression <im1b1 && im1b2 && im1b3 && im1b4 && im1b5 && im2b1 && im2b2 && im2b3 && im2b4 && im2b5>.
+  * Apply this mask to trim images. Use Conversion -> ManageNoData tool -> Apply a mask as no data.
