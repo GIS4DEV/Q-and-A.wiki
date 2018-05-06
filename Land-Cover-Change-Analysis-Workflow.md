@@ -42,8 +42,11 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Make polygons for training classes. ( L9d_DigitizeTrainingAreas)
 * Load training areas and make more polygons in QGIS. (L9e_DigitizeInQGIS)
 * Toggle edit the layer and add polygons for important or left out classes.
+* Can load this training areas layer in SAGA and refine or add polygons based on kmeans classes. ( L9f_SupervisedClassification)
 
 ## Step 6: Supervised Classification
+* Use SAGA for this step.
+* Load the latest image in SAGA and use the training layer as a parameter in Imagery -> Classification -> Supervised Classification for Grids. (L9f_SupervisedClassification, 2:45 onwards) 
 * 
 
 ## Notes: 
