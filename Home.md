@@ -72,8 +72,10 @@ Our main objective is to create a poster that we can use to tell a story of what
 4. Land Cover Classification Tables
 5. Scatterplot connecting the two (once the first four parts are complete)
 
-In order to draw polygons to create our classes, is helpful to have different visualizations of the satellite imagery (e.g. RGB, False Color, NDVI). An unsupervised classification can be helpful to make us think & interpret the landscape like the computer will, and guide us to create polygons to differentiate between classes the algorithm might confuse. It is not necessary, however, to have a nice looking map and legend for the unsupervised classification. RGB, NDVI, and other maps can be helpful to tell a story and also they can look cool. 
+In order to draw polygons to create our classes, it is helpful to have different visualizations of the satellite imagery (e.g. RGB, False Color, NDVI). An unsupervised classification can be helpful to make us think & interpret the landscape like the computer will, and guide us to create polygons to differentiate between classes the algorithm might confuse. It is not necessary, however, to have a nice looking map and legend for the unsupervised classification. RGB, NDVI, and other maps can be helpful to tell a story and also they can look cool. 
 
 Hope this is helpful! - Jonah
 
 Hello everyone! If anyone has trouble loading their image to google earth, I would recommend going through lab video 10a and following the steps to simplify your polygon so that google earth will actually be able to handle the size of the kml file - Hannah
+
+Has anyone else encountered the error "could not initialize classifier from training areas" when trying to run supervised classification in SAGA? If so, did you find your error / how to get past it? The error window asks if I want to continue anyway, but then kills the program when I click okay. Thanks! - Jonah
