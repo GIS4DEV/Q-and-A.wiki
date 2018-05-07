@@ -51,8 +51,19 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Run majority filter to remove noise. (L9i_ReclassifyMajorityFilter, 6:45 onwards)
 * Save all files.
 
+## Step 7: Assess Accuracy of Land Cover Classification
+* Can do this through cross-tabulation by selecting random points and checking if they match with the actual imagery.
+* In SAGA, use Grid -> Tools -> Resampling to simplify the grid so you can create polygons for ground truthing. (L10a_Resampling)
+* To reduce processing time, run this grid through a majority filter. (L10c_RandomPoints)
+* Create polygons of classes. Shapes -> Grid Tools -> Vectorizing Grid Classes. (L10b_VectorizePolygons)
+* Open this shape file in QGIS, specify coordinate system, then use Vector -> Research Tools -> Random points inside polygons (fixed). (L10c_RandomPoints, 1:20 onwards)
+* Convert the points to kml layer and open in Google Earth for ground truthing. (L10d_GroundTruth)
+* Classify the points using satellite data, then load into QGIS and open the google satellite image to fill in any missing values.
+* Convert this shape file into a grid in order to compare. For this, open shape file in SAGA, convert the Name column to integer, then Grid -> Gridding -> Shapes to Grid. (L10e_ShapeToGrid)
+
 ## Notes: 
 * Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
 * To get a nice visualization in QGIS, set Red bank to 4, Green band to 3, Blue band to 2, and select contrast enhancement -> Stretch to MinMax -> Mean +- sd. (L9e_DigitizeInQGIS)
 * Additional topics mentioned in L9g_ClassificationResults: Looking at spectral signatures of classes, texture analysis.
+* When exporting saga tif after supervised classification, the coordinate system is often undefined. Be careful to define the coordinate system when loading into a GIS like Q.
 
