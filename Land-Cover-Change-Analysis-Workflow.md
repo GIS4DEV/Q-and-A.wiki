@@ -60,6 +60,7 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Convert the points to kml layer and open in Google Earth for ground truthing. (L10d_GroundTruth)
 * Classify the points using satellite data, then load into QGIS and open the google satellite image to fill in any missing values.
 * Convert this shape file into a grid in order to compare. For this, open shape file in SAGA, convert the Name column to integer, then Grid -> Gridding -> Shapes to Grid. (L10e_ShapeToGrid)
+* Crosstabulate with Imagery -> Classification -> Confusion Matrix (two grids). (L10f_Crosstabulate)
 
 ## Notes: 
 * Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
