@@ -61,6 +61,20 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Classify the points using satellite data, then load into QGIS and open the google satellite image to fill in any missing values.
 * Convert this shape file into a grid in order to compare. For this, open shape file in SAGA, convert the Name column to integer, then Grid -> Gridding -> Shapes to Grid. (L10e_ShapeToGrid)
 * Crosstabulate with Imagery -> Classification -> Confusion Matrix (two grids). (L10f_Crosstabulate)
+* Look at the confusion table: y axis is map classification and x axis is ground truth, AccUser is producer's reliability.
+* Summary table provides the kappa statistic and overall accuracy.
+* Use these tables to refine classification.
+
+## Step 8: Detect Land Change
+* Continue in SAGA and use the same confusion table tool as before: Imagery -> Classification -> Confusion Matrix (two grids). Classification 1 should be the older image and classification 2 should be the newer image, output as area. (L10g_ChangeDetection)
+* Load combination layer and look at legend to qualitatively look at the change in land use.
+* In the confusion table, rows represent the earlier year and columns represent the newer year.
+* Suggested: Save change table and reclassify using excel method to reduce number of fields.
+
+## Step 9: Summarize Change by Polygons
+
+
+
 
 ## Notes: 
 * Can look at GIMMS to check land cover change. (L8j_FinishedKmeans)
