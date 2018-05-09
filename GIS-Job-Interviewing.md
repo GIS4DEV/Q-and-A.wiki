@@ -1,0 +1,1 @@
+See the [Geospatial Competency Model](patial-technology.aspx) to think about all the skills employers will value: 
