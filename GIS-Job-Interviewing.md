@@ -2,7 +2,6 @@ See the [Geospatial Competency Model](https://www.careeronestop.org/competencymo
 
 ### Questions asked in GIS Interviews
 
-Which do you prefer, vector or raster?
+Which do you prefer, vector or raster? Why?
 
-What is your favorite GIS tool?
-
+What is your favorite GIS tool? Why?
