@@ -1,1 +1,1 @@
-See the [Geospatial Competency Model](patial-technology.aspx) to think about all the skills employers will value: 
+See the [Geospatial Competency Model](https://www.careeronestop.org/competencymodel/competency-models/geospatial-technology.aspx) to think about all the skills employers will value: 
