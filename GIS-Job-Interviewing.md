@@ -1,1 +1,8 @@
-See the [Geospatial Competency Model](https://www.careeronestop.org/competencymodel/competency-models/geospatial-technology.aspx) to think about all the skills employers will value: 
+See the [Geospatial Competency Model](https://www.careeronestop.org/competencymodel/competency-models/geospatial-technology.aspx) to think about all the skills employers will value.
+
+Questions asked in GIS Interviews:
+
+Which do you prefer, vector or raster?
+
+What is your favorite GIS tool?
+
