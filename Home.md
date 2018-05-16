@@ -86,3 +86,6 @@ This is probably due to having a set of classes that are too similar to one anot
 
 ### Workflow for final project
 Hey everyone, I've been compiling a workflow while doing remote sensing analysis for the final project on the page "Land Cover Change Analysis Workflow". It has each step linked to relevant parts from the lab/videos so you wouldn't have to spend too much time looking for specific steps. Please feel free to contribute to it so we can have a comprehensive workflow! - Trisha
+
+### Cannot move forward with classification
+I had to return to classification because my old image was causing significant trouble and I cannot move forward with the mask for the supervised classification because my k-means clustering map was so bright that clouds are reflecting the same as certain bodies of water and plots of land. Therefore I have classes that include clouds (which I want to exclude) as well as pieces of land and lakes, which I would rather keep. Did anyone else encounter this problem at any point? -Casey
