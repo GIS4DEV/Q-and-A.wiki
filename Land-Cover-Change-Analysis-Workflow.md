@@ -50,6 +50,11 @@ Math) where TOA (Top of Atmosphere) equals:
 ◦ (REFLECTANCE_MULT_BAND * im1b1 + REFLECTANCE_ADD_BAND) / sin(SUN_ELEVATION)
 Preempt the fact that Band Math dos not regard the nodata value with: evaluation ? true formula : false formula
 
+Run a model as a batch script: with your model for calculating top of atmosphere reflectance,correct all of your Landsat 8 reflectance bands at the same time.
+• First, create a new folder, TOAR
+• Right-click your model and Execute as Batch Process
+◦ Select each of your Landsat bands for InputBand from 1 to 9
+◦ Set the outputTOAR to B in your TOAR folder. (Autofill with numbers).
 
 
 ### Before Landsat 8
