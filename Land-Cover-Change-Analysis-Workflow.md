@@ -48,7 +48,7 @@ Use band math to convert to top-of-atmosphere reflectance.
 This formula can be implemented in Orfeo's Band Math module (Miscellaneous  Band
 Math) where TOA (Top of Atmosphere) equals:
 ◦ (REFLECTANCE_MULT_BAND * im1b1 + REFLECTANCE_ADD_BAND) / sin(SUN_ELEVATION)
-Preempt the fact that Band Math dos not regard the nodata value with: <evaluation> ? <true formula> : <false formula>
+Preempt the fact that Band Math dos not regard the nodata value with: evaluation ? true formula : false formula
 
 
 
