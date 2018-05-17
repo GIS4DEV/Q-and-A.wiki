@@ -72,6 +72,7 @@ Requires the following: concatenate band images, optical calibration, and manage
 ## Step 4: Unsupervised Classification 
 * Use SAGA and trimmed images from previous step.
 * Tools -> Imagery -> Classification -> K-Means Clustering for Grids. (L8i_KMeans)
+* Can add NDVI layer to grids, parameters: combined method, 18 clusters, 20 iterations.
 * Simplified classification when you want to create a mask for clouds:
   * Mark clusters as clouds or no clouds.
   * Reclassify the cluster layer to get rid of duplicates. Clean and make two excel sheets, assign 0 to clouds, then Grid -> Tools -> Reclassify Grid Values. ( L9a_ReclassifyFilter)
