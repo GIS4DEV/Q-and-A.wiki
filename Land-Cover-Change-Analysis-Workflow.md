@@ -14,6 +14,19 @@ Detailed instructions are in Lab Five in the course manual. Summary:
 ### Landsat 8
 These steps are outlined in Lab 7.
 
+In order to configure the processing framework of Orfeo in QGIS- 
+• Go to Processing  Options. 
+• Expand the Providers menu to GRASS commands 
+
+• Under settings, expand the providers menu and select the GRASS commands. Once there: delete the value for the Msys folder setting. 
+
+• Then expand the Orfeo Toolbox (image analysis) menu:
+◦set the OTB application folder to C:\Orfeo\lib\otb\applications
+◦set the OTB command line tools folder to C:\Orfeo\bin. 
+
+• Select OK. Then close and re-open QGIS to apply the changes 
+(If the Processing Toolbox is not open yet, go to Processing -> Toolbox and the Orfeo Toolbox should now appear). 
+
 ### Before Landsat 8
 Requires the following: concatenate band images, optical calibration, and manage noData. These steps can be carried out in Orfeo and are outlined in Lab 8 and in the videos L8a_Concatenate, L8b_OpticalCalibration, L8h_RecapOpticalCalibrationMaskingPatching. Summary:
 
