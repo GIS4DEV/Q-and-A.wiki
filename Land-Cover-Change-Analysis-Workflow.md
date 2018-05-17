@@ -27,6 +27,10 @@ In order to configure the processing framework of Orfeo in QGIS-
 • Select OK. Then close and re-open QGIS to apply the changes 
 (If the Processing Toolbox is not open yet, go to Processing -> Toolbox and the Orfeo Toolbox should now appear). 
 
+Add the reflective Landsat bands to your QGIS project:
+◦ Exclude the thermal energy band from analysis, by moving bands 10 and 11 into a folder saved as: Thermal folder. 
+• Then add band 2 (blue) to the QGIS project.
+
 ### Before Landsat 8
 Requires the following: concatenate band images, optical calibration, and manage noData. These steps can be carried out in Orfeo and are outlined in Lab 8 and in the videos L8a_Concatenate, L8b_OpticalCalibration, L8h_RecapOpticalCalibrationMaskingPatching. Summary:
 
