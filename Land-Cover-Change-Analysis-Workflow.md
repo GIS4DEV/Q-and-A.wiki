@@ -50,6 +50,8 @@ Math) where TOA (Top of Atmosphere) equals:
 ◦ (REFLECTANCE_MULT_BAND * im1b1 + REFLECTANCE_ADD_BAND) / sin(SUN_ELEVATION)
 Preempt the fact that Band Math dos not regard the nodata value with: <evaluation> ? <true formula> : <false formula>
 
+
+
 ### Before Landsat 8
 Requires the following: concatenate band images, optical calibration, and manage noData. These steps can be carried out in Orfeo and are outlined in Lab 8 and in the videos L8a_Concatenate, L8b_OpticalCalibration, L8h_RecapOpticalCalibrationMaskingPatching. Summary:
 
