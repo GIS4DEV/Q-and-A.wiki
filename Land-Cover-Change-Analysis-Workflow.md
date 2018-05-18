@@ -110,12 +110,17 @@ Requires the following: concatenate band images, optical calibration, and manage
 * Use these tables to refine classification.
 
 ## Step 8: Detect Land Change
-* Continue in SAGA and use the same confusion table tool as before: Imagery -> Classification -> Confusion Matrix (two grids). Classification 1 should be the older image and classification 2 should be the newer image, output as area. (L10g_ChangeDetection)
-* Load combination layer and look at legend to qualitatively look at the change in land use.
+* Continue in SAGA and use the same confusion table tool as before: Imagery -> Classification -> Confusion Matrix (two grids). Classification 1 should be the older image and classification 2 should be the newer image, output as area (most probably output is in sq metres). (L10g_ChangeDetection)
+* Load combination layer and look at legend to qualitatively identify at the change in land use.
 * In the confusion table, rows represent the earlier year and columns represent the newer year.
 * Suggested: Save change table and reclassify using excel method to reduce number of fields.
 
 ## Step 9: Summarize Change by Polygons
+* Export polygon from QGIS as a shapefile in the projection system of the raster. Load it in SAGA so that it overlaps with the t1 to t2 combination layer.
+* Convert this shapefile to a grid. Grid -> Gridding -> Shapes to grid tool.
+* Now cross-tabulate roaster districts with land cover change.
+* L10i mentions how to visualize land cover change, i.e. reclassifying the raster. Reclassify the raster such that you have a layer containing only the land cover change categories of interest. For example: deforestation, increased agriculture, etc.
+
 
 
 
