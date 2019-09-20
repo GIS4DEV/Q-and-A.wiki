@@ -4,6 +4,9 @@ This is a wiki set up to ask questions and post answers regarding the technical 
 ### How can I add a question?
 Go into editing mode using the edit button at the top-right. Then scroll the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 
+### When to expose geometries as text, or not
+Many code examples and instructional materials use a `geom_to_wkt() `function in Field Calculator or an 'astext()' function in SQL to show you, in a human-readable form, what the geometry data is. These functions are almost always just for debugging and instructional purposes, so you normally take them out before using the geometry data in a formula.
+
 ### Hints for spatial functions in QGIS Execute SQL
 `ST_Distance()` seems to be more reliable than `Distance()`, perhaps all the ST_ prefix functions are also more reliable?
 ST_Transform() seems most reliable when it is the first function run on a geometry, so e.g.
