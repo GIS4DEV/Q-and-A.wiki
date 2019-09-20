@@ -4,6 +4,15 @@ This is a wiki set up to ask questions and post answers regarding the technical 
 ### How can I add a question?
 Go into editing mode using the edit button at the top-right. Then scroll the end of the document and add a new line, starting with h3, or three hash-tags.  Type a short title to your question.  Then start a new line and add more information.
 
+### Hints for spatial functions in QGIS Execute SQL
+`ST_Distance()` seems to be more reliable than `Distance()`, perhaps all the ST_ prefix functions are also more reliable?
+ST_Transform() seems most reliable when it is the first function run on a geometry, so e.g.
+`centroid(transform(geometry, 4326))` works better than
+`transform(centroid(geometry),4326)`
+
+### Hint for model builder
+You can right click an algorithm and _deactivate_ temporarily, causing that part of the model to be saved, but not run. This can be helpful for testing and model development.
+
 ### I can't calculate new geometries based on my custom projection
 First, make sure your new projection is really in the `spatial_ref_sys` table, and that all the parameters are correct.
 Second, make sure your geometry column is registered in the `geometry_columns` table, and that it's registered to the new SRID you're trying to project to.
